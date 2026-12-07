@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con Baliza Naranja.">
+  <title>Contacto | Baliza Naranja</title>
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/main.js"></script>
+</head>
+
+<body>
+  <!-- CABECERA: logo, nombre de la tienda y menú principal -->
+  <header>
+    <a class="logo" href="../index.html">
+      <img src="../img/logo.svg" alt="Logo de Baliza Naranja">
+      <h1>Baliza <span>Naranja</span></h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="brujulas.html">Brújulas</a></li>
+        <li><a href="electronica.html">Electrónica</a></li>
+        <li><a href="textil.html">Textil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li class="carrito">🛒 <span id="contador">0</span></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <!-- CUERPO: contenido principal de la página -->
+    <main>
+      <p class="migas"><a href="../index.html">Inicio</a> &gt; Contacto</p>
+      <section>
+        <h2>Contacto</h2>
+        <p>¿Tienes dudas sobre un producto o un pedido? Escríbenos.</p>
+        <form>
+          <fieldset>
+            <legend>Tus datos</legend>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email">
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono">
+          </fieldset>
+
+          <fieldset>
+            <legend>Tu consulta</legend>
+            <label for="motivo">Motivo:</label>
+            <select id="motivo">
+              <option>Duda sobre un producto</option>
+              <option>Estado de mi pedido</option>
+              <option>Devolución</option>
+              <option>Otro</option>
+            </select>
+
+            <p>Nivel en orientación:</p>
+            <input type="radio" name="nivel" id="nivel1" checked> <label class="opcion" for="nivel1">Iniciación</label>
+            <input type="radio" name="nivel" id="nivel2"> <label class="opcion" for="nivel2">Medio</label>
+            <input type="radio" name="nivel" id="nivel3"> <label class="opcion" for="nivel3">Élite</label>
+
+            <label for="fecha">Fecha del pedido:</label>
+            <input type="date" id="fecha">
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" rows="5"></textarea>
+
+            <p><input type="checkbox" id="acepto"> <label class="opcion" for="acepto">Quiero recibir la newsletter</label></p>
+          </fieldset>
+
+          <button class="boton" type="button" onclick="enviarFormulario()">Enviar</button>
+          <button class="boton" type="reset">Borrar</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Dónde estamos</h2>
+        <iframe src="https://maps.google.com/maps?q=Madrid&amp;output=embed" width="100%" height="300"></iframe>
+      </section>
+    </main>
+
+    <!-- PANEL LATERAL: navegación por categorías, newsletter y redes sociales -->
+    <aside>
+      <h3>Categorías</h3>
+      <nav>
+        <ul>
+          <li><a href="brujulas.html">Brújulas</a>
+            <ul>
+              <li><a href="brujula-pulgar.html">Brújula de pulgar</a></li>
+              <li><a href="brujula-placa.html">Brújula de placa</a></li>
+            </ul>
+          </li>
+          <li><a href="electronica.html">Electrónica</a>
+            <ul>
+              <li><a href="tarjeta-electronica.html">Tarjeta electrónica</a></li>
+            </ul>
+          </li>
+          <li><a href="textil.html">Textil</a>
+            <ul>
+              <li><a href="camiseta-tecnica.html">Camiseta técnica</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <h3>Newsletter</h3>
+      <p>Recibe ofertas y el calendario de carreras:</p>
+      <input type="email" id="correo" placeholder="tu@correo.com">
+      <button class="boton" onclick="suscribirse()">Suscribirme</button>
+
+      <h3>Enlaces de interés</h3>
+      <ul>
+        <li><a href="https://www.fedo.org/" target="_blank">Federación Española de Orientación</a></li>
+        <li><a href="https://orienteering.sport/" target="_blank">International Orienteering Federation</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <nav>
+      <a href="../index.html">Inicio</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="contacto.html">Contacto</a> |
+      <a href="../rss.xml">RSS</a> |
+      <a href="../atom.xml">Atom</a>
+    </nav>
+    <p>Baliza Naranja · Calle del Bosque 12, Madrid · <a href="mailto:hola@balizanaranja.es">hola@balizanaranja.es</a></p>
+    <p>&copy; 2026 Baliza Naranja. Trabajo de enfoque de Lenguajes de Marcas (ASIR). Tienda ficticia con fines educativos.</p>
+  </footer>
+</body>
+
+</html>

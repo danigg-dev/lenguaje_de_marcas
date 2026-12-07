@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cinco consejos para tu primera carrera de orientación.">
+  <title>Tu primera carrera de orientación | Baliza Naranja</title>
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/main.js"></script>
+</head>
+
+<body>
+  <!-- CABECERA: logo, nombre de la tienda y menú principal -->
+  <header>
+    <a class="logo" href="../index.html">
+      <img src="../img/logo.svg" alt="Logo de Baliza Naranja">
+      <h1>Baliza <span>Naranja</span></h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="brujulas.html">Brújulas</a></li>
+        <li><a href="electronica.html">Electrónica</a></li>
+        <li><a href="textil.html">Textil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li class="carrito">🛒 <span id="contador">0</span></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <!-- CUERPO: contenido principal de la página -->
+    <main>
+      <p class="migas"><a href="../index.html">Inicio</a> &gt; <a href="blog.html">Blog</a> &gt; Tu primera carrera</p>
+      <article>
+        <h2>Tu primera carrera de orientación: 5 consejos</h2>
+        <p><time datetime="2026-11-20">20 de noviembre de 2026</time> · Equipo Baliza Naranja</p>
+        <figure>
+          <img src="../img/blog-carrera.svg" alt="Baliza de orientación en el bosque" width="300">
+          <figcaption>Una baliza naranja y blanca en el bosque.</figcaption>
+        </figure>
+        <ol>
+          <li><strong>Elige un recorrido corto</strong>: empieza por la categoría de iniciación.</li>
+          <li><strong>Orienta el mapa</strong>: gíralo para que coincida con el terreno.</li>
+          <li><strong>Lleva el dedo en el mapa</strong>: así no pierdes dónde estás.</li>
+          <li><strong>Comprueba el código</strong> de cada baliza antes de picar.</li>
+          <li><strong>No corras más de lo que piensas</strong>: un error cuesta más que ir despacio.</li>
+        </ol>
+        <p>Si te ha gustado, echa un vistazo a nuestra <a href="brujula-placa.html">brújula de iniciación</a>.</p>
+        <p><a href="blog.html">← Volver al blog</a></p>
+      </article>
+    </main>
+
+    <!-- PANEL LATERAL: navegación por categorías, newsletter y redes sociales -->
+    <aside>
+      <h3>Categorías</h3>
+      <nav>
+        <ul>
+          <li><a href="brujulas.html">Brújulas</a>
+            <ul>
+              <li><a href="brujula-pulgar.html">Brújula de pulgar</a></li>
+              <li><a href="brujula-placa.html">Brújula de placa</a></li>
+            </ul>
+          </li>
+          <li><a href="electronica.html">Electrónica</a>
+            <ul>
+              <li><a href="tarjeta-electronica.html">Tarjeta electrónica</a></li>
+            </ul>
+          </li>
+          <li><a href="textil.html">Textil</a>
+            <ul>
+              <li><a href="camiseta-tecnica.html">Camiseta técnica</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <h3>Newsletter</h3>
+      <p>Recibe ofertas y el calendario de carreras:</p>
+      <input type="email" id="correo" placeholder="tu@correo.com">
+      <button class="boton" onclick="suscribirse()">Suscribirme</button>
+
+      <h3>Enlaces de interés</h3>
+      <ul>
+        <li><a href="https://www.fedo.org/" target="_blank">Federación Española de Orientación</a></li>
+        <li><a href="https://orienteering.sport/" target="_blank">International Orienteering Federation</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <nav>
+      <a href="../index.html">Inicio</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="contacto.html">Contacto</a> |
+      <a href="../rss.xml">RSS</a> |
+      <a href="../atom.xml">Atom</a>
+    </nav>
+    <p>Baliza Naranja · Calle del Bosque 12, Madrid · <a href="mailto:hola@balizanaranja.es">hola@balizanaranja.es</a></p>
+    <p>&copy; 2026 Baliza Naranja. Trabajo de enfoque de Lenguajes de Marcas (ASIR). Tienda ficticia con fines educativos.</p>
+  </footer>
+</body>
+
+</html>

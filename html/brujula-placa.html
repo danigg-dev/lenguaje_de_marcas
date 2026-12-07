@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brújula de placa para iniciación.">
+  <title>Brújula de placa | Baliza Naranja</title>
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/main.js"></script>
+</head>
+
+<body>
+  <!-- CABECERA: logo, nombre de la tienda y menú principal -->
+  <header>
+    <a class="logo" href="../index.html">
+      <img src="../img/logo.svg" alt="Logo de Baliza Naranja">
+      <h1>Baliza <span>Naranja</span></h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="brujulas.html">Brújulas</a></li>
+        <li><a href="electronica.html">Electrónica</a></li>
+        <li><a href="textil.html">Textil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li class="carrito">🛒 <span id="contador">0</span></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <!-- CUERPO: contenido principal de la página -->
+    <main>
+      <p class="migas"><a href="../index.html">Inicio</a> &gt; <a href="brujulas.html">Brújulas</a> &gt; Brújula de placa</p>
+      <section class="ficha">
+        <figure>
+          <img src="../img/brujula-placa.jpg" alt="Brújula de placa">
+          <figcaption>Brújula de placa</figcaption>
+        </figure>
+        <div class="detalle">
+          <h2>Brújula de placa</h2>
+          <p>La brújula clásica con base transparente, regla y lupa. Ideal para aprender a tomar rumbos y para senderismo.</p>
+          <p class="precio">19,50 €</p>
+          <button class="boton" onclick="anadirAlCarrito()">Añadir al carrito</button>
+          <h3>Características</h3>
+          <table>
+            <tr><th>Característica</th><th>Valor</th></tr>
+            <tr><td>Estabilidad</td><td>2 segundos</td></tr>
+            <tr><td>Peso</td><td>30 g</td></tr>
+            <tr><td>Extras</td><td>Regla, lupa y cordón</td></tr>
+            <tr><td>Garantía</td><td>2 años</td></tr>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- PANEL LATERAL: navegación por categorías, newsletter y redes sociales -->
+    <aside>
+      <h3>Categorías</h3>
+      <nav>
+        <ul>
+          <li><a href="brujulas.html">Brújulas</a>
+            <ul>
+              <li><a href="brujula-pulgar.html">Brújula de pulgar</a></li>
+              <li><a href="brujula-placa.html">Brújula de placa</a></li>
+            </ul>
+          </li>
+          <li><a href="electronica.html">Electrónica</a>
+            <ul>
+              <li><a href="tarjeta-electronica.html">Tarjeta electrónica</a></li>
+            </ul>
+          </li>
+          <li><a href="textil.html">Textil</a>
+            <ul>
+              <li><a href="camiseta-tecnica.html">Camiseta técnica</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <h3>Newsletter</h3>
+      <p>Recibe ofertas y el calendario de carreras:</p>
+      <input type="email" id="correo" placeholder="tu@correo.com">
+      <button class="boton" onclick="suscribirse()">Suscribirme</button>
+
+      <h3>Enlaces de interés</h3>
+      <ul>
+        <li><a href="https://www.fedo.org/" target="_blank">Federación Española de Orientación</a></li>
+        <li><a href="https://orienteering.sport/" target="_blank">International Orienteering Federation</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <nav>
+      <a href="../index.html">Inicio</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="contacto.html">Contacto</a> |
+      <a href="../rss.xml">RSS</a> |
+      <a href="../atom.xml">Atom</a>
+    </nav>
+    <p>Baliza Naranja · Calle del Bosque 12, Madrid · <a href="mailto:hola@balizanaranja.es">hola@balizanaranja.es</a></p>
+    <p>&copy; 2026 Baliza Naranja. Trabajo de enfoque de Lenguajes de Marcas (ASIR). Tienda ficticia con fines educativos.</p>
+  </footer>
+</body>
+
+</html>

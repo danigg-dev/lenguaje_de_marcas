@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tienda online de material de orientación: brújulas, electrónica y textil.">
+  <title>Inicio | Baliza Naranja</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js"></script>
+</head>
+
+<body>
+  <!-- CABECERA: logo, nombre de la tienda y menú principal -->
+  <header>
+    <a class="logo" href="index.html">
+      <img src="img/logo.svg" alt="Logo de Baliza Naranja">
+      <h1>Baliza <span>Naranja</span></h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="html/brujulas.html">Brújulas</a></li>
+        <li><a href="html/electronica.html">Electrónica</a></li>
+        <li><a href="html/textil.html">Textil</a></li>
+        <li><a href="html/blog.html">Blog</a></li>
+        <li><a href="html/contacto.html">Contacto</a></li>
+        <li class="carrito">🛒 <span id="contador">0</span></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <!-- CUERPO: contenido principal de la página -->
+    <main>
+      <p class="migas">Estás en: Inicio</p>
+      <section class="portada">
+        <h2>Todo para tu próxima carrera de orientación</h2>
+        <img src="img/mapa-portada.svg" alt="Mapa de orientación con un recorrido de tres controles">
+        <p>En <strong>Baliza Naranja</strong> somos corredores de orientación y vendemos el material que usamos
+          cada fin de semana: <mark>brújulas, tarjetas electrónicas y ropa técnica</mark>. Envío gratis a partir de 50 €.</p>
+      </section>
+
+      <section>
+        <h2>Productos destacados</h2>
+        <div class="productos">
+          <article class="producto">
+            <img src="img/brujula-pulgar.jpg" alt="Brújula de pulgar">
+            <h3>Brújula de pulgar</h3>
+            <p class="precio">39,90 €</p>
+            <a class="boton" href="html/brujula-pulgar.html">Ver producto</a>
+          </article>
+          <article class="producto">
+            <img src="img/tarjeta-electronica.jpg" alt="Tarjeta electrónica">
+            <h3>Tarjeta electrónica</h3>
+            <p class="precio">44,00 €</p>
+            <a class="boton" href="html/tarjeta-electronica.html">Ver producto</a>
+          </article>
+          <article class="producto">
+            <img src="img/camiseta-tecnica.jpg" alt="Camiseta técnica">
+            <h3>Camiseta técnica</h3>
+            <p class="precio">24,95 €</p>
+            <a class="boton" href="html/camiseta-tecnica.html">Ver producto</a>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>¿Qué es la orientación?</h2>
+        <article>
+          <p>La orientación es un deporte en el que hay que pasar por una serie de controles (balizas) marcados en un
+            mapa, en el orden indicado y en el menor tiempo posible, ayudándote solo del mapa y la brújula.</p>
+          <p>Para orientarte solo necesitas un mapa y una brújula:</p>
+          <video controls width="100%">
+            <source src="videos/scouts-mapa-brujula.mp4" type="video/mp4">
+            Tu navegador no soporta la etiqueta video.
+          </video>
+        </article>
+      </section>
+    </main>
+
+    <!-- PANEL LATERAL: navegación por categorías, newsletter y redes sociales -->
+    <aside>
+      <h3>Categorías</h3>
+      <nav>
+        <ul>
+          <li><a href="html/brujulas.html">Brújulas</a>
+            <ul>
+              <li><a href="html/brujula-pulgar.html">Brújula de pulgar</a></li>
+              <li><a href="html/brujula-placa.html">Brújula de placa</a></li>
+            </ul>
+          </li>
+          <li><a href="html/electronica.html">Electrónica</a>
+            <ul>
+              <li><a href="html/tarjeta-electronica.html">Tarjeta electrónica</a></li>
+            </ul>
+          </li>
+          <li><a href="html/textil.html">Textil</a>
+            <ul>
+              <li><a href="html/camiseta-tecnica.html">Camiseta técnica</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <h3>Newsletter</h3>
+      <p>Recibe ofertas y el calendario de carreras:</p>
+      <input type="email" id="correo" placeholder="tu@correo.com">
+      <button class="boton" onclick="suscribirse()">Suscribirme</button>
+
+      <h3>Enlaces de interés</h3>
+      <ul>
+        <li><a href="https://www.fedo.org/" target="_blank">Federación Española de Orientación</a></li>
+        <li><a href="https://orienteering.sport/" target="_blank">International Orienteering Federation</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="html/blog.html">Blog</a> |
+      <a href="html/contacto.html">Contacto</a> |
+      <a href="rss.xml">RSS</a> |
+      <a href="atom.xml">Atom</a>
+    </nav>
+    <p>Baliza Naranja · Calle del Bosque 12, Madrid · <a href="mailto:hola@balizanaranja.es">hola@balizanaranja.es</a></p>
+    <p>&copy; 2026 Baliza Naranja. Trabajo de enfoque de Lenguajes de Marcas (ASIR). Tienda ficticia con fines educativos.</p>
+  </footer>
+</body>
+
+</html>

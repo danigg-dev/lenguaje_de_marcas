@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog de Baliza Naranja: consejos, carreras y novedades de orientación.">
+  <title>Blog | Baliza Naranja</title>
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/main.js"></script>
+</head>
+
+<body>
+  <!-- CABECERA: logo, nombre de la tienda y menú principal -->
+  <header>
+    <a class="logo" href="../index.html">
+      <img src="../img/logo.svg" alt="Logo de Baliza Naranja">
+      <h1>Baliza <span>Naranja</span></h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="brujulas.html">Brújulas</a></li>
+        <li><a href="electronica.html">Electrónica</a></li>
+        <li><a href="textil.html">Textil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li class="carrito">🛒 <span id="contador">0</span></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <!-- CUERPO: contenido principal de la página -->
+    <main>
+      <p class="migas"><a href="../index.html">Inicio</a> &gt; Blog</p>
+      <section>
+        <h2>Blog de Baliza Naranja</h2>
+        <p>Consejos, crónicas de carreras y novedades de la tienda.</p>
+
+        <article class="entrada">
+          <h3><a href="blog-primera-carrera.html">Tu primera carrera de orientación: 5 consejos</a></h3>
+          <time datetime="2026-11-20">20 de noviembre de 2026</time>
+          <p>Si nunca has corrido una carrera de orientación, aquí tienes lo básico para disfrutarla desde el primer día.</p>
+          <a href="blog-primera-carrera.html">Leer más →</a>
+        </article>
+
+        <article class="entrada">
+          <h3>Cómo elegir tu brújula</h3>
+          <time datetime="2026-11-05">5 de noviembre de 2026</time>
+          <p>Pulgar o placa: comparamos los dos tipos en nuestra sección de <a href="brujulas.html">brújulas</a>.</p>
+        </article>
+      </section>
+
+      <section class="feeds">
+        <h2>Suscríbete al blog</h2>
+        <p>Puedes seguir el blog con tu lector de noticias favorito usando nuestros canales
+          RSS y Atom:</p>
+        <a class="boton" href="../rss.xml">Canal RSS</a>
+        <a class="boton" href="../atom.xml">Canal Atom</a>
+        <p>O añádelo directamente a un agregador:</p>
+        <ul>
+          <li><a href="https://feedly.com/i/subscription/feed/https://danigg-dev.github.io/lenguaje_de_marcas/rss.xml" target="_blank">Seguir en Feedly (RSS)</a></li>
+          <li><a href="https://www.inoreader.com/?add_feed=https://danigg-dev.github.io/lenguaje_de_marcas/atom.xml" target="_blank">Seguir en Inoreader (Atom)</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- PANEL LATERAL: navegación por categorías, newsletter y redes sociales -->
+    <aside>
+      <h3>Categorías</h3>
+      <nav>
+        <ul>
+          <li><a href="brujulas.html">Brújulas</a>
+            <ul>
+              <li><a href="brujula-pulgar.html">Brújula de pulgar</a></li>
+              <li><a href="brujula-placa.html">Brújula de placa</a></li>
+            </ul>
+          </li>
+          <li><a href="electronica.html">Electrónica</a>
+            <ul>
+              <li><a href="tarjeta-electronica.html">Tarjeta electrónica</a></li>
+            </ul>
+          </li>
+          <li><a href="textil.html">Textil</a>
+            <ul>
+              <li><a href="camiseta-tecnica.html">Camiseta técnica</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <h3>Newsletter</h3>
+      <p>Recibe ofertas y el calendario de carreras:</p>
+      <input type="email" id="correo" placeholder="tu@correo.com">
+      <button class="boton" onclick="suscribirse()">Suscribirme</button>
+
+      <h3>Enlaces de interés</h3>
+      <ul>
+        <li><a href="https://www.fedo.org/" target="_blank">Federación Española de Orientación</a></li>
+        <li><a href="https://orienteering.sport/" target="_blank">International Orienteering Federation</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <nav>
+      <a href="../index.html">Inicio</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="contacto.html">Contacto</a> |
+      <a href="../rss.xml">RSS</a> |
+      <a href="../atom.xml">Atom</a>
+    </nav>
+    <p>Baliza Naranja · Calle del Bosque 12, Madrid · <a href="mailto:hola@balizanaranja.es">hola@balizanaranja.es</a></p>
+    <p>&copy; 2026 Baliza Naranja. Trabajo de enfoque de Lenguajes de Marcas (ASIR). Tienda ficticia con fines educativos.</p>
+  </footer>
+</body>
+
+</html>

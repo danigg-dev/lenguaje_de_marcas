@@ -1,0 +1,231 @@
+/* Hoja de estilos de Baliza Naranja
+   Colores: naranja #f26522, verde #1f4d2b y blanco (colores de una baliza) */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+a {
+  color: #1f4d2b;
+}
+
+a:hover {
+  color: #f26522;
+}
+
+h2 {
+  color: #1f4d2b;
+}
+
+/* ----- Cabecera ----- */
+header {
+  background-color: #1f4d2b;
+  padding: 10px 30px;
+  overflow: hidden;
+}
+
+.logo {
+  float: left;
+  color: white;
+  text-decoration: none;
+}
+
+.logo img {
+  width: 50px;
+  vertical-align: middle;
+}
+
+.logo h1 {
+  display: inline;
+  font-size: 26px;
+  vertical-align: middle;
+}
+
+.logo span {
+  color: #f26522;
+}
+
+header nav {
+  float: right;
+}
+
+header nav li {
+  display: inline;
+  margin-left: 15px;
+}
+
+header nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.carrito {
+  background-color: #f26522;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+}
+
+/* ----- Cuerpo: contenido a la izquierda y panel lateral a la derecha ----- */
+.contenedor {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+main {
+  width: 75%;
+}
+
+aside {
+  width: 25%;
+  background-color: #eef3ea;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+aside h3 {
+  color: #1f4d2b;
+  border-bottom: 2px solid #f26522;
+}
+
+.migas {
+  color: gray;
+}
+
+.portada img {
+  width: 100%;
+}
+
+/* ----- Productos ----- */
+.producto {
+  display: inline-block;
+  width: 250px;
+  margin: 10px;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid #ddd;
+  text-align: center;
+  vertical-align: top;
+}
+
+.producto img {
+  height: 200px;
+  max-width: 100%;
+}
+
+.precio {
+  color: #f26522;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.boton {
+  background-color: #f26522;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: #1f4d2b;
+  color: white;
+}
+
+/* ----- Ficha de producto ----- */
+.ficha figure {
+  float: left;
+  width: 40%;
+  margin: 0 20px 0 0;
+}
+
+.ficha img {
+  max-width: 100%;
+  max-height: 400px;
+}
+
+.ficha .detalle {
+  overflow: hidden;
+}
+
+/* ----- Tablas ----- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+th {
+  background-color: #1f4d2b;
+  color: white;
+}
+
+/* ----- Formulario ----- */
+fieldset {
+  margin-bottom: 15px;
+  background-color: white;
+}
+
+legend {
+  color: #1f4d2b;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+.opcion {
+  display: inline;
+}
+
+input,
+select,
+textarea {
+  width: 95%;
+  padding: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
+
+/* ----- Vídeo y audio ----- */
+video,
+audio {
+  width: 100%;
+}
+
+/* ----- Blog ----- */
+.entrada {
+  background-color: white;
+  border-left: 5px solid #f26522;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+}
+
+/* ----- Pie de página ----- */
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: #f26522;
+}

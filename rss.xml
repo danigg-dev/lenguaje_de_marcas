@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Blog de Baliza Naranja</title>
+    <link>https://danigg-dev.github.io/lenguaje_de_marcas/html/blog.html</link>
+    <description>Consejos, carreras y novedades de la tienda de orientación Baliza Naranja</description>
+    <language>es-es</language>
+    <item>
+      <title>Tu primera carrera de orientación: 5 consejos</title>
+      <link>https://danigg-dev.github.io/lenguaje_de_marcas/html/blog-primera-carrera.html</link>
+      <description>Si nunca has corrido una carrera de orientación, aquí tienes lo básico para disfrutarla desde el primer día.</description>
+      <pubDate>Fri, 20 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://danigg-dev.github.io/lenguaje_de_marcas/html/blog-primera-carrera.html</guid>
+    </item>
+    <item>
+      <title>Cómo elegir tu brújula</title>
+      <link>https://danigg-dev.github.io/lenguaje_de_marcas/html/brujulas.html</link>
+      <description>Pulgar o placa: comparamos los dos tipos de brújula.</description>
+      <pubDate>Thu, 05 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://danigg-dev.github.io/lenguaje_de_marcas/html/brujulas.html</guid>
+    </item>
+  </channel>
+</rss>

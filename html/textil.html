@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ropa técnica para orientación: camisetas y pantalones.">
+  <title>Textil | Baliza Naranja</title>
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/main.js"></script>
+</head>
+
+<body>
+  <!-- CABECERA: logo, nombre de la tienda y menú principal -->
+  <header>
+    <a class="logo" href="../index.html">
+      <img src="../img/logo.svg" alt="Logo de Baliza Naranja">
+      <h1>Baliza <span>Naranja</span></h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="brujulas.html">Brújulas</a></li>
+        <li><a href="electronica.html">Electrónica</a></li>
+        <li><a href="textil.html">Textil</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li class="carrito">🛒 <span id="contador">0</span></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <!-- CUERPO: contenido principal de la página -->
+    <main>
+      <p class="migas"><a href="../index.html">Inicio</a> &gt; Textil</p>
+      <section>
+        <h2>Textil</h2>
+        <p>Ropa resistente a zarzas y ramas, transpirable y ligera.</p>
+        <div class="productos">
+        <article class="producto">
+          <img src="../img/camiseta-tecnica.jpg" alt="Camiseta técnica">
+          <h3>Camiseta técnica</h3>
+          <p>Tejido ligero y resistente. Unisex.</p>
+          <p class="precio">24,95 €</p>
+          <a class="boton" href="camiseta-tecnica.html">Ver producto</a>
+        </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Guía de tallas</h2>
+        <table>
+          <caption>Medidas en centímetros</caption>
+          <thead>
+            <tr><th>Talla</th><th>Pecho</th><th>Largo</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>S</td><td>88-94</td><td>68</td></tr>
+            <tr><td>M</td><td>94-100</td><td>70</td></tr>
+            <tr><td>L</td><td>100-106</td><td>72</td></tr>
+            <tr><td>XL</td><td>106-112</td><td>74</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- PANEL LATERAL: navegación por categorías, newsletter y redes sociales -->
+    <aside>
+      <h3>Categorías</h3>
+      <nav>
+        <ul>
+          <li><a href="brujulas.html">Brújulas</a>
+            <ul>
+              <li><a href="brujula-pulgar.html">Brújula de pulgar</a></li>
+              <li><a href="brujula-placa.html">Brújula de placa</a></li>
+            </ul>
+          </li>
+          <li><a href="electronica.html">Electrónica</a>
+            <ul>
+              <li><a href="tarjeta-electronica.html">Tarjeta electrónica</a></li>
+            </ul>
+          </li>
+          <li><a href="textil.html">Textil</a>
+            <ul>
+              <li><a href="camiseta-tecnica.html">Camiseta técnica</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <h3>Newsletter</h3>
+      <p>Recibe ofertas y el calendario de carreras:</p>
+      <input type="email" id="correo" placeholder="tu@correo.com">
+      <button class="boton" onclick="suscribirse()">Suscribirme</button>
+
+      <h3>Enlaces de interés</h3>
+      <ul>
+        <li><a href="https://www.fedo.org/" target="_blank">Federación Española de Orientación</a></li>
+        <li><a href="https://orienteering.sport/" target="_blank">International Orienteering Federation</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <nav>
+      <a href="../index.html">Inicio</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="contacto.html">Contacto</a> |
+      <a href="../rss.xml">RSS</a> |
+      <a href="../atom.xml">Atom</a>
+    </nav>
+    <p>Baliza Naranja · Calle del Bosque 12, Madrid · <a href="mailto:hola@balizanaranja.es">hola@balizanaranja.es</a></p>
+    <p>&copy; 2026 Baliza Naranja. Trabajo de enfoque de Lenguajes de Marcas (ASIR). Tienda ficticia con fines educativos.</p>
+  </footer>
+</body>
+
+</html>
